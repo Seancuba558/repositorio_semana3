@@ -4,4 +4,7 @@ def Ejer1():
 
     print(f"\n Hola {nombre}, bienvenido al curso de FA de {carrera}")
 
-Ejer1()
+def ejer2():
+    print("\"Sean\"")
+
+ejer2()

@@ -6,7 +6,7 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Ejer1();
+            Ejer2();
             Console.ReadKey(); // realizando detenimiento de consola
         }
         static void Ejer1()
@@ -20,6 +20,10 @@ namespace ConsoleApp1
             carrera = Console.ReadLine();
 
             Console.WriteLine($"\n Hola {nombre}, bienvenido al curso de FA de {carrera}");
+        }
+        static void Ejer2()
+        {
+            Console.WriteLine("\"Sean\"");
         }
     }
 }
