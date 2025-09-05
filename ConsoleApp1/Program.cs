@@ -6,7 +6,7 @@ namespace ConsoleApp1
     {
         static void Main(string[] args)
         {
-            Ejer2();
+            Ejer3();
             Console.ReadKey(); // realizando detenimiento de consola
         }
         static void Ejer1()
@@ -24,6 +24,22 @@ namespace ConsoleApp1
         static void Ejer2()
         {
             Console.WriteLine("\"Sean\"");
+        }
+        static void Ejer3()
+        {
+            Console.Write("Ingrese x: ");
+            int x = int.Parse(Console.ReadLine());
+
+            Console.Write("Ingrese y: ");
+            int y = Convert.ToInt32(Console.ReadLine());
+
+            double divi = (double)x / (double)y;
+
+            Console.WriteLine($"\n La suma es: {x +  y}");
+            Console.WriteLine($"La resta es: {x - y}");
+            Console.WriteLine($"La multiplicacion: {x * y}");
+            Console.WriteLine($"La division  {x / y}");
+
         }
     }
 }

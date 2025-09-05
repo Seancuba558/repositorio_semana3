@@ -7,4 +7,13 @@ def Ejer1():
 def ejer2():
     print("\"Sean\"")
 
-ejer2()
+def ejer3():
+    x = int(input("Ingrese x: "))
+    y = int(input("Ingrese y: "))
+    
+    print ("\n Suma: " + (x + y))
+    print ("Resta: " + (x - y))
+    print ("Multiplicacion: " + (x * y))
+    print ("Division: " + (x / y))
+
+ejer3()
